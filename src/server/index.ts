@@ -47,7 +47,7 @@ if (isMain || process.env.TWIGGY_AUTOSTART === '1') {
   const seeded = seedDatabase();
   orderSimulator.resumeActiveOrders();
   const app = createApp();
-  app.listen(config.port, () => {
+  app.listen(config.port, '0.0.0.0', () => {
     console.log(`Twiggy Commerce + MCP + Genie server running at http://localhost:${config.port}`);
     console.log(`Seeded ${seeded.restaurants} restaurants & ${seeded.dishes} dishes.`);
     console.log(`MCP Streamable HTTP endpoint: http://localhost:${config.port}/mcp`);

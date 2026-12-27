@@ -1,5 +1,7 @@
 # Twiggy + Genie AI (MCP Food Delivery Platform)
 
+[![Deploy to Render](https://render.com/images/deploy-to-render-button.svg)](https://render.com/deploy?repo=https://github.com/darshankavali2006-crypto/Twiggy-AI-food-delivery)
+
 A full-stack food delivery platform built for India's AI-assistant ordering era:
 - **Twiggy Commerce API** — 120 restaurants, 3,000 dishes across 6 cities (`Bengaluru`, `Mumbai`, `Delhi`, `Hyderabad`, `Chennai`, `Pune`), preserving exact dataset IDs (`R001`–`R120`, `D0001`–`D3000`).
 - **Twiggy Remote MCP Server (`/mcp`)** — Stateless Streamable HTTP endpoint using `@modelcontextprotocol/sdk`, authenticated per user with Bearer tokens.

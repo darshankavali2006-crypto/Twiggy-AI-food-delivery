@@ -1,0 +1,32 @@
+# One-click Render Blueprint for Twiggy Commerce + Remote MCP Server + Genie AI
+# Deploy straight from GitHub: New -> Blueprint -> select Twiggy-AI-food-delivery -> Apply
+services:
+  - type: web
+    name: twiggy-genie
+    runtime: node
+    plan: free
+    autoDeploy: true
+    buildCommand: npm install --include=dev && npm run build
+    startCommand: npm start
+    healthCheckPath: /api/health
+    envVars:
+      - key: NODE_VERSION
+        value: "22"
+      - key: NODE_ENV
+        value: production
+      - key: JWT_SECRET
+        generateValue: true
+      - key: DB_PATH
+        value: ./data/twiggy.sqlite
+      - key: ORDER_SIM_INTERVAL_MS
+        value: "8000"
+      # Optional: Add any one LLM key in Render Dashboard -> Environment after deploy.
+      # If omitted, Genie runs its built-in deterministic MCP tool-calling engine cleanly.
+      # - key: GEMINI_API_KEY
+      #   sync: false
+      # - key: GROQ_API_KEY
+      #   sync: false
+      # - key: OPENROUTER_API_KEY
+      #   sync: false
+      # - key: OPENAI_API_KEY
+      #   sync: false

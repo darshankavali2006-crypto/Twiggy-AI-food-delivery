@@ -4,6 +4,9 @@
   "description": "Twiggy food delivery platform with remote MCP server and Genie AI ordering agent",
   "private": true,
   "type": "module",
+  "engines": {
+    "node": ">=22.13.0"
+  },
   "scripts": {
     "dev": "concurrently \"npm run dev:server\" \"npm run dev:client\"",
     "dev:server": "tsx watch src/server/index.ts",
